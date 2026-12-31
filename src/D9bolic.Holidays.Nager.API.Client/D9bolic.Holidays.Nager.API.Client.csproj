@@ -7,6 +7,17 @@
              MA* rules: Meziantou analyzer fires on generated partial class stubs.
              EnableGenerateDocumentationFile: IDE0005 advisory; no XML docs for client stub. -->
         <NoWarn>$(NoWarn);CS0168;SYSLIB0051;MA0002;MA0004;MA0006;MA0015;MA0048;EnableGenerateDocumentationFile</NoWarn>
+        <PackageId>D9bolic.Holidays.Nager.API.Client</PackageId>
+        <Authors>D9bolic</Authors>
+        <Description>Strongly typed .NET client for the Nager.Date public holidays REST API, generated with the D9bolic API client generator.</Description>
+        <Version>0.0.1</Version>
+        <RepositoryUrl>https://github.com/D9bolic/D9bolic.Api.Client.Nager.git</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <PackageOutputPath>..\..\artifacts</PackageOutputPath>
+        <IncludeSymbols>false</IncludeSymbols>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageReleaseNotes>Initial release. Strongly typed client for the Nager.Date public holidays API.</PackageReleaseNotes>
     </PropertyGroup>
 
     <ItemGroup>
