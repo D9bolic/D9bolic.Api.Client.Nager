@@ -4,9 +4,9 @@
 
 **A strongly typed .NET client for the Nager.Date public-holidays API - generated at compile time, published as NuGet.**
 
-This package is produced by the [D9bolic API client generator](https://github.com/D9bolic/Api.Client): a `.client` file describing the Nager.Date OpenAPI document is compiled into fully typed resource classes and request/response wrappers. The generated code ships inside the package - no runtime code generation, no CLI step.
+This package is produced by the [D9bolic API client generator](https://github.com/D9bolic/D9bolic.Api.Client): a `.client` file describing the Nager.Date OpenAPI document is compiled into fully typed resource classes and request/response wrappers. The generated code ships inside the package - no runtime code generation, no CLI step.
 
-Part of the [D9bolic](https://github.com/D9bolic) suite. Generator reference: [`docs/Generator.md`](https://github.com/D9bolic/Api.Client/blob/main/docs/Generator.md).
+Part of the [D9bolic](https://github.com/D9bolic) suite. Generator reference: [`docs/Generator.md`](https://github.com/D9bolic/D9bolic.Api.Client/blob/main/docs/Generator.md).
 
 ## Package
 
@@ -30,7 +30,7 @@ var nager = new NagerClient(settings);
 var holidays = await nager.PublicHolidays.GetByCountryAndYearAsync("DE", 2026);
 ```
 
-Configuration (base URL, timeouts) and cross-cutting middleware are documented in the [generator docs](https://github.com/D9bolic/Api.Client/blob/main/docs/Generator.md).
+Configuration (base URL, timeouts) and cross-cutting middleware are documented in the [generator docs](https://github.com/D9bolic/D9bolic.Api.Client/blob/main/docs/Generator.md).
 
 ## Build locally
 
