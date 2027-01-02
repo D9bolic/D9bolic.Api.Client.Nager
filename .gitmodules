@@ -1,4 +1,0 @@
-[submodule "Api.Client"]
-	path = Api.Client
-	url = https://github.com/D9bolic/Api.Client.git
-	branch = main
