@@ -10,7 +10,7 @@
         <PackageId>D9bolic.Holidays.Nager.API.Client</PackageId>
         <Authors>D9bolic</Authors>
         <Description>Strongly typed .NET client for the Nager.Date public holidays REST API, generated with the D9bolic API client generator.</Description>
-        <Version>0.0.2</Version>
+        <Version>0.0.3</Version>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <RepositoryUrl>https://github.com/D9bolic/D9bolic.Api.Client.Nager.git</RepositoryUrl>
         <RepositoryType>git</RepositoryType>
@@ -43,3 +43,4 @@
     </ItemGroup>
 
 </Project>
+
